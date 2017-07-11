@@ -1,6 +1,3 @@
-Change Log
-==========
-
 ## Version `master`
 
 _2017-??-??_
