@@ -1,25 +1,23 @@
 Change Log
 ==========
 
+## Version `master`
+
+_2017-??-??_
+
+ * 
+
 ## Version 0.26.1
 
 _2017-07-11_
 
- * @maniax89 Fix fileinfo to file_info in discovery example b454877  
- * @maniax89 [discovery] Add update_document method 543faad  
- * @manishth NameError: name 'features' is not defined 8648293  
- * @manishth Update natural_language_understanding_v1.py 844d8b9  
- * @bruceadams Discovery create_collection must send JSON bff824a  
- * @jeffpk62 Tone: Improve test for content type 66761b9  
- * @jeffpk62 Tone: Accommodate non-deternminstic ordering of method parameters ba3067f  
- * @jeffpk62 Tone: Attempt to address lint error 84b052d  
- * @jeffpk62 Tone Analyzer: Address comment for content-type position and add/upda… 1e7020d  
- * @jeffpk62 Tone Analyzer: Add support for JSON and HTML input to tone() method d6cde31  
- * @jsstylos adding changelog a3a52ca  
- * @jsstylos renaming methods to use snake case, fixing test case 7925eaf  
- * @g-may Update natural_language_understanding_v1.py 32c544f  
- * @g-may list models methods and tests 568cb2a  
- * @alexchao Fix SpeechToTextV1.add_corpus() to use POST instead of GET, closes #207
+ * Added: Upload document method in Discovery
+ * Fixed: `features` is not defined in NLU test
+ * Fixed: Discovery create_collection must send JSON
+ * Added: Support for JSON and HTML input to `tone()`
+ * Fixed: Renaming methods to use snake case
+ * Added: Add list models method to NLU
+ * Fixed: `SpeechToTextV1.add_corpus()` to use POST instead of GET
 
 ## Version 0.26.0
 
