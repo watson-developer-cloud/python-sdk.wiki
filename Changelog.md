@@ -1,8 +1,29 @@
-## Version `master`
+## Version 1.0
 
-_2017-??-??_
+_2017-10-27_
 
- * 
+Version 1.0 introduces automatically generated service classes for several services.
+
+Services that are **not affected** in this release:
+
+ * Speech to Text
+ * Text to Speech
+ * Retrieve and Rank
+ * Document Conversion
+ * Tradeoff Analytics
+
+Services that are **affected** in this release:
+
+ * Discovery
+ * Conversation
+ * Natural Language Understanding
+ * Natural Language Classifier
+ * Tone Analyzer
+ * Language Translator
+ * Personality Insights
+ * Visual Recognition
+
+Upon upgrading the SDK, follow the migration guide [here](https://github.com/watson-developer-cloud/python-sdk/wiki/Migration). 
 
 ## Version 0.26.1
 
