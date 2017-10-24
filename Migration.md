@@ -16,11 +16,11 @@ This version of the SDK accepts either models or dicts as input parameters and p
     * add_training_data_query -> add_training_data
     * delete_training_data_query -> delete_training_data
     * get_training_data_query -> get_training_data
-    * list_training_data_query_examples -> list_training_examples
     * add_training_data_query_example -> create_training_example
     * delete_training_data_query_example -> delete_training_example
     * get_training_data_query_example -> get_training_example
     * update_training_data_query_example -> update_training_example
+  * `list_training_data_query_examples()` is removed
 
 ## Language Traslator
   * Some methods have been renamed:
