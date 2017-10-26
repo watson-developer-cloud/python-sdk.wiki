@@ -54,7 +54,11 @@ This version of the SDK accepts either models or dicts as input parameters and p
     ```
 
 ## Tone Analyzer
-  * `tone()` parameter `tones` has been removed (new version date)
+  * `tone()` parameters have been reordered:
+     ```python
+     tone(self, tone_input, content_type='application/json', sentences=None, tones=None, content_language=None,
+             accept_language=None)
+     ```
   * `tone()` parameter `text` replaced by `tone_input`
   * `tone()` parameter `content_type` default value changed from `text/plain` to `application/json`
   * `tone()` parameters `content_language` and `accept_language` have been added
