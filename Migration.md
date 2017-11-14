@@ -1,4 +1,4 @@
-# Version 1.0
+# Version 1.0 (2017-11-13)
 This version of the SDK accepts either models or dicts as input parameters and produces dicts as method responses. Models for response classes are still generated and not pruned, so users can create a model from the returned dict.
 
 ## Conversation
