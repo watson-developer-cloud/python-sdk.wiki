@@ -1,6 +1,6 @@
 ## Version 1.0
 
-_2017-10-27_
+_2017-11-13_
 
 Version 1.0 introduces automatically generated service classes for several services.
 
