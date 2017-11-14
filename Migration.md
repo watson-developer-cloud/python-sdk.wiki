@@ -22,7 +22,7 @@ This version of the SDK accepts either models or dicts as input parameters and p
     * update_training_data_query_example -> update_training_example
   * `list_training_data_query_examples()` is removed
 
-## Language Traslator
+## Language Translator
   * Some methods have been renamed:
     * get_models -> list_models
     * get_identifiable_languages -> list_identifiable_languages
