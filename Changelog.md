@@ -1,4 +1,17 @@
-## Version 1.0
+## Version 1.0.1
+
+_2017-11-28_
+
+* ba62ca2 Fixed fix `add_custom_word()` to use PUT
+* 5d8872d New: add `train_custom_model` and update `custom_model` tests
+* 038b47c Misc: remove reduntant is `None` checks
+* 9993f13 Fixed: path to open in examples
+* 203f131 Fixed: update Natural Language Classifier examples to use new method signatures
+* 32adf85 Fixed: add `customization_weight` parameter to `recognize()` for Speech to Text
+* 9289a2b Fixed: `create-classifier` to pass `training_metadata` correctly
+
+
+## Version 1.0.0
 
 _2017-11-13_
 
