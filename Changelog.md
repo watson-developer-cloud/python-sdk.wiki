@@ -1,3 +1,10 @@
+## Version 1.0.2
+
+_2017-12-11_
+
+* 08c4f19d52ace329419618bb210429529733a8ee New: Regenerated Discovery V1, added query relation
+* 978b894757b9354dc46403d646b1aeb7904c9cbb New: Renerated Natural Language Understanding
+
 ## Version 1.0.1
 
 _2017-11-28_
