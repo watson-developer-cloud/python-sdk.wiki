@@ -8,7 +8,7 @@ This version of the SDK accepts either models or dicts as input parameters and p
   * `create_configuration()` parameter `config_data={"name": ""}` renamed to `name`
   * `update_configuration()` parameter `config_data={"name": ""}` renamed to `name`
   * `add_document()` parameter `file_data` is removed. File contents are now passed with the `file/filename` parameters.
-  * `update_document()` parameters `mime_type` renamed to `file_content_type`, `file_info` and `file_date` replaced by `file` and `filename` is the file name given to the file
+  * `update_document()` parameters `mime_type` renamed to `file_content_type`, `file_info` and `file_data` replaced by `file`, and `filename` is the file name given to the file
   * Some methods have been renamed:
     * get_environments -> list_environments
     * test_document -> test_configuration_in_environment
