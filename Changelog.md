@@ -1,3 +1,23 @@
+## Version 1.1.0
+_2018-03-09_
+
+Services that are generated the first time:
+* Speech to Text
+* Text to Speech
+
+In the above services, many methods would be deprecated. Try to move to the new ones.
+
+Services that are **Deprecated**
+ * Retrieve and Rank
+ * Document Conversion
+ * Tradeoff Analytics
+ * Alchemy
+ * Dialog
+
+The error response also has the `response`, `global transaction id` and `transaction id` added
+
+Upon upgrading the SDK, follow the migration guide [here](https://github.com/watson-developer-cloud/python-sdk/wiki/Migration). 
+
 ## Version 1.0.2
 
 _2017-12-11_
