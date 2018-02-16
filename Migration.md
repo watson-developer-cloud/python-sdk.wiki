@@ -1,3 +1,83 @@
+# Version 1.1.0
+_2018-03-09_
+
+ ## Conversation
+  * Change: update_workspace() has a new parameter `append`
+  * Change: message() has a new parameter `nodes_visited_details`
+
+ ## Discovery
+  * New: `create_expansions`, `delete_expansions` and `list_expansions` have been added
+
+## Speech to Text
+  * Change: `add_corpus()` parameter `file_data` renamed to `corpus_file`, additional parameter `corpus_filename`
+  * Change: SpeechToTextV1.__init__() does not take in keyword arguments. Its method signature is now:
+      ```
+        def __init__(self, url=default_url, username=None, password=None)
+      ```
+
+  * Deprecated: `models` would be deprecated, use `list_models`
+  * Deprecated:`create_custom_model` would be deprecated, use `create_language_model`
+  * Deprecated:`delete_custom_model` would be deprecated, use `delete_language_model`
+  * Deprecated:`get_custom_model` would be deprecated, use `get_language_model`
+  * Deprecated:`list_custom_models` would be deprecated, use `list_language_models`
+  * Deprecated:`train_custom_model` would be deprecated, use `train_language_model`
+  * Deprecated:`train_custom_model` would be deprecated, use `train_language_model`
+  * Deprecated:`add_custom_word` would be deprecated, use `add_word`
+  * Deprecated:`add_custom_words` would be deprecated, use `add_words`
+  * Deprecated:`delete_custom_word` would be deprecated, use `delete_word`
+  * Deprecated:`get_custom_word` would be deprecated, use `get_word`
+  * Deprecated:`list_custom_words` would be deprecated, use `list_words`
+  * Change: `recognize()` have some parameters deprecated: `continuous` and `interim_results`. The following is the method signature:
+    ```
+          def recognize(self,
+                  model=None,
+                  customization_id=None,
+                  acoustic_customization_id=None,
+                  customization_weight=None,
+                  version=None,
+                  audio=None,
+                  content_type='audio/basic',
+                  inactivity_timeout=None,
+                  keywords=None,
+                  keywords_threshold=None,
+                  max_alternatives=None,
+                  word_alternatives_threshold=None,
+                  word_confidence=None,
+                  timestamps=None,
+                  profanity_filter=None,
+                  smart_formatting=None,
+                  speaker_labels=None):
+    ```
+  * New: methods to handle asyncronous recognitions have been added:
+    * check_job, check_jobs, create_job and delete_job
+  * New: methods to register and unregister callbac urls:
+    * register_callback and unregister_callback
+  * New: methods around language models:
+    * reset_language_model and upgrade_language_model
+  * New: methods supporting custom acoustic models:
+    * create_acoustic_model, delete_acoustic_model, get_acoustic_model, list_acoustic_models, reset_acoustic_model and train_acoustic_model
+  * New: methods supporting custom  audio resources:
+    * add_audio, delete_audio, get_audio, list_audio
+
+## Text to Speech
+  * Change: TextToSpeechV1.__init__() does not take in keyword arguments. Its method signature is now:
+      ```
+        def __init__(self, url=default_url, username=None, password=None)
+      ```
+  * Change: `synthesize` returns a response object
+  * Deprecated: `voices` would be deprecated, use `list_voices`
+  * Deprecated: `pronunciation` would be deprecated, use `get_pronunciation`
+  * Deprecated:m`create_customization` would be deprecated, use `create_voice_model`
+  * Deprecated: `delete_customization` would be deprecated, use `delete_voice_model`
+  * Deprecated: `get_customization` would be deprecated, use `get_voice_model`
+  * Deprecated: `customizations` would be deprecated, use `list_voice_models`
+  * Deprecated: `update_customization` would be deprecated, use `update_voice_model`
+  * Deprecated: `set_customization_word` would be deprecated, use `add_word`
+  * Deprecated: `add_customization_words` would be deprecated, use `add_words`
+  * Deprecated: `delete_customization_word` would be deprecated, use `delete_word`
+  * Deprecated: `get_customization_word` would be deprecated, use `get_word`
+  * Deprecated: `get_customization_words` would be deprecated, use `list_words`
+
 # Version 1.0 (2017-11-13)
 This version of the SDK accepts either models or dicts as input parameters and produces dicts as method responses. Models for response classes are still generated and not pruned, so users can create a model from the returned dict.
 
