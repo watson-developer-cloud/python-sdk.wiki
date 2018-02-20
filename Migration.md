@@ -11,7 +11,7 @@ _2018-03-09_
 ## Speech to Text
   * Change: `add_corpus()` parameter `file_data` renamed to `corpus_file`, additional parameter `corpus_filename`
   * Change: SpeechToTextV1.__init__() does not take in keyword arguments. Its method signature is now:
-      ```
+      ```py
         def __init__(self, url=default_url, username=None, password=None)
       ```
 
@@ -28,7 +28,7 @@ _2018-03-09_
   * Deprecated:`get_custom_word` would be deprecated, use `get_word`
   * Deprecated:`list_custom_words` would be deprecated, use `list_words`
   * Change: `recognize()` have some parameters deprecated: `continuous` and `interim_results`. The following is the method signature:
-    ```
+    ```py
           def recognize(self,
                   model=None,
                   customization_id=None,
@@ -61,7 +61,7 @@ _2018-03-09_
 
 ## Text to Speech
   * Change: TextToSpeechV1.__init__() does not take in keyword arguments. Its method signature is now:
-      ```
+      ```py
         def __init__(self, url=default_url, username=None, password=None)
       ```
   * Change: `synthesize` returns a response object
@@ -102,6 +102,7 @@ This version of the SDK accepts either models or dicts as input parameters and p
     * get_training_data_query_example -> get_training_example
     * update_training_data_query_example -> update_training_example
   * `list_training_data_query_examples()` is removed
+  *  `query()` parameter `query_options` changed to `filter`
 
 ## Language Translator
   * Some methods have been renamed:
