@@ -1,32 +1,43 @@
 # Version 1.1.0
 _2018-03-09_
 
- ## Conversation
+## Conversation
   * Change: update_workspace() has a new parameter `append`
   * Change: message() has a new parameter `nodes_visited_details`
+  * Change: get_workspace(), list_workspaces(), get_intent(), list_intents(), get_example(), list_examples(), get_entity(), list_entities(), get_value(), list_values(), get_synonym(), list_synonyms(), get_dialog_node(), list_dialog_nodes(), get_counterexample(), list_counterexamples() has a new parameter `include_audit`
 
- ## Discovery
+## Discovery
   * New: `create_expansions`, `delete_expansions` and `list_expansions` have been added
+  * Change: federated_query(), federated_query_notices(), query(), query_notices() has new parameters `similar`, `similar_document_ids` and `similar_fields`
 
 ## Speech to Text
-  * Change: `add_corpus()` parameter `file_data` renamed to `corpus_file`, additional parameter `corpus_filename`
+  * New: `recognize_with_websocket()` method has been added. For more information look into examples in speech to text. There is also a microphone example added.
+  ```py
+      def recognize_with_websocket(self,
+                                 audio=None,
+                                 content_type='audio/l16; rate=44100',
+                                 model='en-US_BroadbandModel',
+                                 recognize_callback=None,
+                                 customization_id=None,
+                                 acoustic_customization_id=None,
+                                 customization_weight=None,
+                                 version=None,
+                                 inactivity_timeout=None,
+                                 interim_results=True,
+                                 keywords=None,
+                                 keywords_threshold=None,
+                                 max_alternatives=1,
+                                 word_alternatives_threshold=None,
+                                 word_confidence=False,
+                                 timestamps=False,
+                                 profanity_filter=None,
+                                 smart_formatting=False,
+                                 speaker_labels=None):
+  ```
   * Change: SpeechToTextV1.__init__() does not take in keyword arguments. Its method signature is now:
       ```py
         def __init__(self, url=default_url, username=None, password=None)
       ```
-
-  * Deprecated: `models` would be deprecated, use `list_models`
-  * Deprecated:`create_custom_model` would be deprecated, use `create_language_model`
-  * Deprecated:`delete_custom_model` would be deprecated, use `delete_language_model`
-  * Deprecated:`get_custom_model` would be deprecated, use `get_language_model`
-  * Deprecated:`list_custom_models` would be deprecated, use `list_language_models`
-  * Deprecated:`train_custom_model` would be deprecated, use `train_language_model`
-  * Deprecated:`train_custom_model` would be deprecated, use `train_language_model`
-  * Deprecated:`add_custom_word` would be deprecated, use `add_word`
-  * Deprecated:`add_custom_words` would be deprecated, use `add_words`
-  * Deprecated:`delete_custom_word` would be deprecated, use `delete_word`
-  * Deprecated:`get_custom_word` would be deprecated, use `get_word`
-  * Deprecated:`list_custom_words` would be deprecated, use `list_words`
   * Change: `recognize()` have some parameters deprecated: `continuous` and `interim_results`. The following is the method signature:
     ```py
           def recognize(self,
@@ -48,6 +59,19 @@ _2018-03-09_
                   smart_formatting=None,
                   speaker_labels=None):
     ```
+  * Change: `add_corpus()` parameter `file_data` renamed to `corpus_file`, additional parameter `corpus_filename`
+  * Deprecated: `models` would be deprecated, use `list_models`
+  * Deprecated:`create_custom_model` would be deprecated, use `create_language_model`
+  * Deprecated:`delete_custom_model` would be deprecated, use `delete_language_model`
+  * Deprecated:`get_custom_model` would be deprecated, use `get_language_model`
+  * Deprecated:`list_custom_models` would be deprecated, use `list_language_models`
+  * Deprecated:`train_custom_model` would be deprecated, use `train_language_model`
+  * Deprecated:`train_custom_model` would be deprecated, use `train_language_model`
+  * Deprecated:`add_custom_word` would be deprecated, use `add_word`
+  * Deprecated:`add_custom_words` would be deprecated, use `add_words`
+  * Deprecated:`delete_custom_word` would be deprecated, use `delete_word`
+  * Deprecated:`get_custom_word` would be deprecated, use `get_word`
+  * Deprecated:`list_custom_words` would be deprecated, use `list_words`
   * New: methods to handle asyncronous recognitions have been added:
     * check_job, check_jobs, create_job and delete_job
   * New: methods to register and unregister callbac urls:
