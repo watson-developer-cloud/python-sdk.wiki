@@ -2,13 +2,13 @@
 _2018-03-09_
 
 ## Conversation
-  * Change: update_workspace() has a new parameter `append`
-  * Change: message() has a new parameter `nodes_visited_details`
-  * Change: get_workspace(), list_workspaces(), get_intent(), list_intents(), get_example(), list_examples(), get_entity(), list_entities(), get_value(), list_values(), get_synonym(), list_synonyms(), get_dialog_node(), list_dialog_nodes(), get_counterexample(), list_counterexamples() has a new parameter `include_audit`
+  * Change: `update_workspace()` has a new parameter `append`
+  * Change: `message()` has a new parameter `nodes_visited_details`
+  * Change: `get_workspace(), list_workspaces(), get_intent(), list_intents(), get_example(), list_examples(), get_entity(), list_entities(), get_value(), list_values(), get_synonym(), list_synonyms(), get_dialog_node(), list_dialog_nodes(), get_counterexample(), list_counterexamples()` has a new parameter `include_audit`
 
 ## Discovery
-  * New: `create_expansions`, `delete_expansions` and `list_expansions` have been added
-  * Change: federated_query(), federated_query_notices(), query(), query_notices() has new parameters `similar`, `similar_document_ids` and `similar_fields`
+  * New: `create_expansions()`, `delete_expansions()` and `list_expansions()` have been added
+  * Change: `federated_query(), federated_query_notices(), query(), query_notices()` has new parameters `similar`, `similar_document_ids` and `similar_fields`
 
 ## Speech to Text
   * New: `recognize_with_websocket()` method has been added. For more information look into examples in speech to text. There is also a microphone example added.
@@ -101,6 +101,30 @@ _2018-03-09_
   * Deprecated: `delete_customization_word` would be deprecated, use `delete_word`
   * Deprecated: `get_customization_word` would be deprecated, use `get_word`
   * Deprecated: `get_customization_words` would be deprecated, use `list_words`
+
+## Visual Recognition
+  * Change: In `classify()`, `parameters` would be deprecated. Pass in the `parameters` values in `url`, `threshold`, `owners` and `classifier_ids`
+```py
+     def classify(self,
+                  images_file=None,
+                  accept_language=None,
+                  images_file_content_type=None,
+                  images_filename=None):
+                  images_filename=None,
+                  url=None,
+                  threshold=None,
+                  owners=None,
+                  classifier_ids=None):
+```
+  * Change: In `detect_faces()`, `parameters` would be deprecated. Pass in the `parameters` values in `url`
+```py
+       def detect_faces(self,
+                      images_file=None,
+                      images_file_content_type=None,
+                      images_filename=None):
+                      images_filename=None,
+                      url=None):
+```
 
 # Version 1.0 (2017-11-13)
 This version of the SDK accepts either models or dicts as input parameters and produces dicts as method responses. Models for response classes are still generated and not pruned, so users can create a model from the returned dict.
