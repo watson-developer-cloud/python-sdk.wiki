@@ -3,11 +3,9 @@ _2018-03-15_
 
 Services that are generated the first time:
 * Assistant
-The IBM Watson Assistant service combines machine learning, natural language
-understanding, and integrated dialog tools to create conversation flows between your apps
-and your users.
+The IBM Watson Assistant service combines machine learning, natural language understanding, and integrated dialog tools to create conversation flows between your apps and your users.
 
-For now, it is rebranding of the conversation service. You can put in the `username` and `password` of the conversation service.
+For now, it is rebranding of the conversation service. You can also put in the `username` and `password` of the conversation service as the functionality is the same and migrating would involve renaming class references.
 
 ## Version 1.1.0
 _2018-03-09_
