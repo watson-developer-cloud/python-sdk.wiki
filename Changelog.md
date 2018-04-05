@@ -1,3 +1,13 @@
+## Version 1.2.2
+_2018-04-05_
+* New: Regenerated Natural Language Classifier with new method `classify_collection`
+* New: Regenerated Visual Recognition with new method `get_core_ml_model`
+ 
+## Version 1.2.1
+_2018-03-23_
+* Fixed: Regenerated Assistant which now has conversation_id, system, created_at, updated_at as optional
+* Fixed: Regenerated Conversation which now has conversation_id, system, created_at, updated_at as optional
+
 ## Version 1.2.0
 _2018-03-15_
 
