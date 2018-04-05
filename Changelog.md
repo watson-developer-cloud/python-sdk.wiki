@@ -1,7 +1,11 @@
-## Version 1.2.2
+## Version 1.3.0
 _2018-04-05_
+* Docs: Update README with a workaround for Python Notebooks in DSK
 * New: Regenerated Natural Language Classifier with new method `classify_collection`
-* New: Regenerated Visual Recognition with new method `get_core_ml_model`
+* New: Regenerated Watson Assistant and Conversation
+* New: Regenerated Visual Recognition
+  * Added `get_core_ml_model`
+  * Removed beta feature `detect_faces`
  
 ## Version 1.2.1
 _2018-03-23_
