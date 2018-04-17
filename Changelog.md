@@ -1,8 +1,41 @@
 ## Version 1.3.2
 _2018-04-17_
-### General (See main README for instructions)
-- New: Ability to send custom headers in requests
-- New: Ability to read response headers
+
+#### New: Ability to send request headers
+Custom headers can be passed in any request in the form of a `dict` as:
+```python
+headers = {
+    'Custom-Header': 'custom_value'
+}
+```
+For example, to send a header called `Custom-Header` to a call in Watson Assistant, pass
+the headers parameter as:
+```python
+from watson_developer_cloud import AssistantV1
+
+assistant = AssistantV1(
+    username='xxx',
+    password='yyy',
+    version='2017-04-21')
+
+response = assistant.list_workspaces(headers={'Custom-Header': 'custom_value'})
+```
+
+#### New: Ability to parse response info
+If you would like access to some HTTP response information along with the response model, you can set the `set_detailed_response()` to `True`
+```python
+from watson_developer_cloud import AssistantV1
+
+assistant = AssistantV1(
+    username='xxx',
+    password='yyy',
+    version='2017-04-21')
+
+assistant.set_detailed_response(True)
+response = assistant.list_workspaces()
+print(response)
+print(response.headers)
+```
 
 ## Version 1.3.0
 _2018-04-05_
