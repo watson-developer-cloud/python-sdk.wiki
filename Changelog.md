@@ -1,3 +1,9 @@
+## Version 1.3.2
+_2018-04-17_
+### General (See main README for instructions)
+- New: Ability to send custom headers in requests
+- New: Ability to read response headers
+
 ## Version 1.3.0
 _2018-04-05_
 * Docs: Update README with a workaround for Python Notebooks in DSK
