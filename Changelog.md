@@ -1,3 +1,19 @@
+## Version 1.3.3
+_2018-04-23_
+
+#### New: Authentication support through IAM(Identity and Access Management.
+The service constructors are now updated to take in IAM details:
+```py
+    def __init__(self,
+                 version,
+                 url=default_url,
+                 username=None,
+                 password=None,
+                 iam_api_key=None,
+                 iam_access_token=None,
+                 iam_url=None):
+```
+
 ## Version 1.3.2
 _2018-04-17_
 
