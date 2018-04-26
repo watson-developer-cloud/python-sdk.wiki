@@ -126,6 +126,18 @@ _2018-03-09_
                       url=None):
 ```
 
+## Tone Analyzer
+  * Change: In `tone()`, the parameter re-ordering causes a breaking change. The new order is:
+```py
+    def tone(self,
+             tone_input,
+             content_type,
+             sentences=None,
+             tones=None,
+             content_language=None,
+             accept_language=None)
+```
+
 # Version 1.0 (2017-11-13)
 This version of the SDK accepts either models or dicts as input parameters and produces dicts as method responses. Models for response classes are still generated and not pruned, so users can create a model from the returned dict.
 
