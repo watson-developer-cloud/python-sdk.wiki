@@ -1,5 +1,5 @@
 ## Version 1.3.4
-_2018-05-17_
+_2018-05-18_
 
 New method `delete_user_data()` for Assistant and Discovery
 
