@@ -1,3 +1,8 @@
+## Version 1.3.5
+_2018-05-30_
+
+New method `delete_user_data()` for Speech to Text, Text to Speech and Visual Recognition
+
 ## Version 1.3.4
 _2018-05-18_
 
