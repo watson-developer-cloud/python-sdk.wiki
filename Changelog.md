@@ -1,4 +1,4 @@
-## Version 1.3.5
+## Version 1.4.0
 _2018-06-12_
 #### New: Language Translator V3.
 Example using IAM authentication
