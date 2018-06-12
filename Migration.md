@@ -38,7 +38,8 @@ _2018-03-09_
       ```py
         def __init__(self, url=default_url, username=None, password=None)
       ```
-  * Change: `recognize()` have some parameters deprecated: `continuous` and `interim_results`. The following is the method signature:
+  * Change: `recognize()` have some parameters deprecated: `continuous` and `interim_results`. The order of the parameters for `recognize` method is changed.  Apps that call `recognize` with positional parameters may need to 
+ use the new parameter ordering. The following is the method signature:
     ```py
           def recognize(self,
                   model=None,
