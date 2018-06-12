@@ -1,4 +1,17 @@
 ## Version 1.3.5
+_2018-06-12_
+#### New: Language Translator V3.
+Example using IAM authentication
+
+```python
+    service = watson_developer_cloud.LanguageTranslatorV3(
+        version='2018-05-01',
+        iam_api_key='iam_api_key')
+```
+#### New: recognize_with_websocket() in Speech to Text
+`recognize_with_websocket` in Speech to text has an additional method in `recognize_callback` called `on_data` that would return unparsed data from the service.
+
+## Version 1.3.5
 _2018-05-30_
 
 New method `delete_user_data()` for Speech to Text, Text to Speech and Visual Recognition
