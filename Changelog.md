@@ -1,3 +1,8 @@
+## Version 1.4.1
+_2018-06-29_
+#### Change: Language Translator V2
+The V2 Language Translator API will no longer be available after July 31, 2018. To take advantage of the latest service enhancements, migrate to the V3 API. 
+
 ## Version 1.4.0
 _2018-06-12_
 #### New: Language Translator V3.
