@@ -1,3 +1,8 @@
+## Version 1.5.0
+_2018-07-12_
+* New: regenerated DiscoveryV1 with new methods create_credentials, get_credentials, update_credentials, list_credentials, delete_credentials.
+* Deprecate: X-Watson-Authorization-Token header for cloud foundry is deprecated.
+
 ## Version 1.4.1
 _2018-06-29_
 #### Change: Language Translator V2
