@@ -1,3 +1,6 @@
+## Latest version
+Newest release features and bug fix information is here: https://github.com/watson-developer-cloud/python-sdk/releases
+
 ## Version 1.5.0
 _2018-07-12_
 * New: regenerated DiscoveryV1 with new methods `create_credentials`, `get_credentials`, `update_credentials`, `list_credentials`, `delete_credentials`.
