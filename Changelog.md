@@ -1,6 +1,131 @@
 ## Latest version
 Newest release features and bug fix information is here: https://github.com/watson-developer-cloud/python-sdk/releases
 
+## NOTE: Upcoming major release breaking changes:
+
+#### GENERAL CHANGES FOR ALL SERVICES:
+* `DetailedResponse` would be the default response which contains the result, headers and HTTP status code
+* `iam_api_key` renamed to `iam_apikey`
+
+#### PERSONALITY INSIGHTS:
+* `profile` method parameter reordering:
+```py
+	    def profile(self,
+                content,
+                content_type,
+                accept=None,
+                content_language=None,
+                accept_language=None,
+                raw_scores=None,
+                csv_headers=None,
+                consumption_preferences=None,
+                **kwargs):
+```
+
+
+#### VISUAL RECOGNITION:
+* `classify` would no longer support the `parameters` keyword, the new interface is:
+```py
+    def classify(self,
+                 images_file=None,
+                 accept_language=None,
+                 url=None,
+                 threshold=None,
+                 owners=None,
+                 classifier_ids=None,
+                 images_file_content_type=None,
+                 images_filename=None,
+                 **kwargs):
+```
+
+* `detect_faces` would no longer support the `parameters` keyword, the new interface is:
+```py
+    def detect_faces(self,
+                     images_file=None,
+                     url=None,
+                     images_file_content_type=None,
+                     images_filename=None,
+                     **kwargs):
+```
+
+#### SPEECH TO TEXT:
+* `recognize` parameter reordering and `version` parameter renamed to `base_model_version`
+```py
+    def recognize(self,
+                  audio,
+                  content_type,
+                  model=None,
+                  customization_id=None,
+                  acoustic_customization_id=None,
+                  base_model_version=None,
+                  customization_weight=None,
+                  inactivity_timeout=None,
+                  keywords=None,
+                  keywords_threshold=None,
+                  max_alternatives=None,
+                  word_alternatives_threshold=None,
+                  word_confidence=None,
+                  timestamps=None,
+                  profanity_filter=None,
+                  smart_formatting=None,
+                  speaker_labels=None,
+                  **kwargs):
+```
+
+* `create_job`, parameter reordering and `version` parameter renamed to `base_model_version`
+```py
+    def create_job(self,
+                   audio,
+                   content_type,
+                   model=None,
+                   callback_url=None,
+                   events=None,
+                   user_token=None,
+                   results_ttl=None,
+                   customization_id=None,
+                   acoustic_customization_id=None,
+                   base_model_version=None,
+                   customization_weight=None,
+                   inactivity_timeout=None,
+                   keywords=None,
+                   keywords_threshold=None,
+                   max_alternatives=None,
+                   word_alternatives_threshold=None,
+                   word_confidence=None,
+                   timestamps=None,
+                   profanity_filter=None,
+                   smart_formatting=None,
+                   speaker_labels=None,
+                   **kwargs):
+```
+
+* `add_corpus` no longer supports `corpus_file_content_type`
+```py
+    def add_corpus(self,
+                   customization_id,
+                   corpus_name,
+                   corpus_file,
+                   allow_overwrite=None,
+                   corpus_filename=None,
+                   **kwargs):
+```
+
+* `add_word` 
+```py
+    def add_word(self,
+                 customization_id,
+                 word_name,
+                 word=None,
+                 sounds_like=None,
+                 display_as=None,
+                 **kwargs):
+```
+
+* `recognize_using_websocket`
+    * `audio` is of type `AudioSource`
+    * `recognize_callback`’s `on_transcription ()` and `on_hypothesis ()` results swapped with each other
+
+
 ## Version 1.5.0
 _2018-07-12_
 * New: regenerated DiscoveryV1 with new methods `create_credentials`, `get_credentials`, `update_credentials`, `list_credentials`, `delete_credentials`.
