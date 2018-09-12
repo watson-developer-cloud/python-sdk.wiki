@@ -2,7 +2,7 @@
 Newest release features and bug fix information is here: https://github.com/watson-developer-cloud/python-sdk/releases
 
 ## Version 2.0.0
-
+_2018-09-12_
 ### GENERAL CHANGES FOR ALL SERVICES:
 * **DetailedResponse** is now the default response which contains the result, headers and HTTP status code. Previously, the response only contained the direct response from the service. Use `get_result()` to obtain the method response.
 
