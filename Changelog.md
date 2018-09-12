@@ -1,13 +1,38 @@
 ## Latest version
 Newest release features and bug fix information is here: https://github.com/watson-developer-cloud/python-sdk/releases
 
-## NOTE: Upcoming major release breaking changes:
+## Version 2.0.0
 
-#### GENERAL CHANGES FOR ALL SERVICES:
-* `DetailedResponse` would be the default response which contains the result, headers and HTTP status code
-* `iam_api_key` renamed to `iam_apikey`
+### GENERAL CHANGES FOR ALL SERVICES:
+* **DetailedResponse** is now the default response which contains the result, headers and HTTP status code. Previously, the response only contained the direct response from the service. Use `get_result()` to obtain the method response.
 
-#### PERSONALITY INSIGHTS:
+```python
+from watson_developer_cloud import AssistantV1
+ assistant = AssistantV1(
+    username='xxx',
+    password='yyy',
+    version='2017-04-21')
+ response = assistant.list_workspaces(headers={'Custom-Header': 'custom_value'})
+print(response.get_result())
+print(response.get_headers())
+print(response.get_status_code())
+```
+
+* iam_api_key renamed to iam_apikey
+The constructor for each service now looks like:
+```python
+    def __init__(
+            self,
+            url=default_url,
+            username=None,
+            password=None,
+            iam_apikey=None,
+            iam_access_token=None,
+            iam_url=None,
+    ):
+```
+
+### PERSONALITY INSIGHTS:
 * `profile` method parameter reordering:
 ```py
 	    def profile(self,
@@ -22,8 +47,7 @@ Newest release features and bug fix information is here: https://github.com/wats
                 **kwargs):
 ```
 
-
-#### VISUAL RECOGNITION:
+### VISUAL RECOGNITION:
 * `classify` would no longer support the `parameters` keyword, the new interface is:
 ```py
     def classify(self,
@@ -47,8 +71,7 @@ Newest release features and bug fix information is here: https://github.com/wats
                      images_filename=None,
                      **kwargs):
 ```
-
-#### SPEECH TO TEXT:
+### SPEECH TO TEXT:
 * `recognize` parameter reordering and `version` parameter renamed to `base_model_version`
 ```py
     def recognize(self,
@@ -99,14 +122,13 @@ Newest release features and bug fix information is here: https://github.com/wats
                    **kwargs):
 ```
 
-* `add_corpus` no longer supports `corpus_file_content_type`
+* `add_corpus` no longer supports `corpus_file_content_type` and `corpus_filename`. The corpus_file should be A `TEXT` file.
 ```py
     def add_corpus(self,
                    customization_id,
                    corpus_name,
                    corpus_file,
                    allow_overwrite=None,
-                   corpus_filename=None,
                    **kwargs):
 ```
 
@@ -122,8 +144,34 @@ Newest release features and bug fix information is here: https://github.com/wats
 ```
 
 * `recognize_using_websocket`
-    * `audio` is of type `AudioSource`
-    * `recognize_callback`’s `on_transcription ()` and `on_hypothesis ()` results swapped with each other
+  * A new underlying websocket client is now used
+  * `audio` is of type `AudioSource`
+  * `recognize_callback`’s `on_transcription ()` and `on_hypothesis ()` results swapped with each other
+```py
+    def recognize_using_websocket(self,
+                                  audio,
+                                  content_type,
+                                  recognize_callback,
+                                  model=None,
+                                  customization_id=None,
+                                  acoustic_customization_id=None,
+                                  customization_weight=None,
+                                  base_model_version=None,
+                                  inactivity_timeout=None,
+                                  interim_results=None,
+                                  keywords=None,
+                                  keywords_threshold=None,
+                                  max_alternatives=None,
+                                  word_alternatives_threshold=None,
+                                  word_confidence=None,
+                                  timestamps=None,
+                                  profanity_filter=None,
+                                  smart_formatting=None,
+                                  speaker_labels=None,
+                                  http_proxy_host=None,
+                                  http_proxy_port=None,
+                                  **kwargs):
+```
 
 
 ## Version 1.5.0
