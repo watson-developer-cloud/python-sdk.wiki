@@ -1,4 +1,4 @@
-# Version 2.0.0
+# Version 2.0.1
 _2018-07-12_
 ## GENERAL CHANGES FOR ALL SERVICES:
 * **DetailedResponse** is now the default response which contains the result, headers and HTTP status code. Previously, the response only contained the direct response from the service. Use `get_result()` to obtain the method response.
