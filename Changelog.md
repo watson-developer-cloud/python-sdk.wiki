@@ -1,6 +1,15 @@
 ## Latest version
 Newest release features and bug fix information is here: https://github.com/watson-developer-cloud/python-sdk/releases
 
+# [2.1.0](https://github.com/watson-developer-cloud/python-sdk/compare/v2.0.1...v2.1.0) (2018-09-21)
+
+
+### Features
+
+* **AssistantV2:** New service AssistantV2 ([a715334](https://github.com/watson-developer-cloud/python-sdk/commit/a715334))
+* **SSL:** Support to disable SSL certificate verification ([e0f1d11](https://github.com/watson-developer-cloud/python-sdk/commit/e0f1d11))
+
+
 ## Version 2.0.1
 _2018-09-12_
 ### GENERAL CHANGES FOR ALL SERVICES:
